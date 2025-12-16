@@ -103,7 +103,7 @@ class ExpenseItem extends StatelessWidget {
         ScaffoldMessenger.of(context).clearSnackBars();
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
-            content: const Text('snack'),
+            content: Text('${expense.title} removed'),
             duration: const Duration(seconds: 3),
             action: SnackBarAction(
               label: 'Undo',
